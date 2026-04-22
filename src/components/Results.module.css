@@ -1,0 +1,333 @@
+/* Primary result */
+.primaryResult {
+  background: linear-gradient(135deg, #0d1520 0%, #13151a 100%);
+  border: 1px solid #2d3240;
+  border-radius: 12px;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+.primaryLeft {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.winRate {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: #4ea8de;
+  font-family: 'Courier New', monospace;
+  line-height: 1;
+}
+
+.winLabel {
+  font-size: 0.82rem;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.1em;
+  color: #5a6070;
+  text-transform: uppercase;
+  margin-top: 0.3rem;
+}
+
+.winSub {
+  font-size: 0.72rem;
+  color: #5a6070;
+  font-family: 'Courier New', monospace;
+  margin-top: 0.2rem;
+}
+
+.primaryRight p {
+  margin-bottom: 0.75rem;
+}
+
+.primaryRight strong {
+  color: #4ea8de;
+}
+
+.primaryRight em {
+  color: #f4a261;
+  font-style: normal;
+}
+
+.pValueBadge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-family: 'Courier New', monospace;
+  color: #52b788;
+  border: 1px solid rgba(82, 183, 136, 0.3);
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  background: rgba(82, 183, 136, 0.08);
+  margin-top: 0.5rem;
+}
+
+/* Helpfulness chart */
+.helpChart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.helpBar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.helpLabel {
+  font-size: 0.82rem;
+  color: #9aa0b0;
+  font-family: 'Courier New', monospace;
+  width: 160px;
+  flex-shrink: 0;
+}
+
+.helpTrack {
+  flex: 1;
+  height: 20px;
+  background: #1a1d24;
+  border-radius: 4px;
+  overflow: visible;
+  position: relative;
+}
+
+.helpFill {
+  height: 100%;
+  border-radius: 4px;
+  opacity: 0.85;
+}
+
+.helpCI {
+  position: absolute;
+  right: -110px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.65rem;
+  color: #5a6070;
+  font-family: 'Courier New', monospace;
+  white-space: nowrap;
+}
+
+.helpNum {
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  width: 36px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* Quality chart */
+.qualityChart {
+  background: #13151a;
+  border: 1px solid #252830;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+.qualityRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.qualityRow:last-of-type {
+  margin-bottom: 0;
+}
+
+.qualityLabel {
+  font-size: 0.78rem;
+  color: #9aa0b0;
+  font-family: 'Courier New', monospace;
+  width: 160px;
+  flex-shrink: 0;
+}
+
+.qualityBars {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.qualityBarWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.qualityBar {
+  height: 10px;
+  border-radius: 3px;
+  opacity: 0.85;
+  transition: width 0.3s ease;
+}
+
+.qualityNum {
+  font-size: 0.72rem;
+  font-family: 'Courier New', monospace;
+  min-width: 24px;
+}
+
+.qualityLegend {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #252830;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  color: #5a6070;
+  font-family: 'Courier New', monospace;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* Algorithm scores */
+.algoScores {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.algoCard {
+  background: #13151a;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 1.25rem 2rem;
+  text-align: center;
+  flex: 1;
+  min-width: 160px;
+}
+
+.algoNum {
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  line-height: 1;
+}
+
+.algoLabel {
+  font-size: 0.75rem;
+  color: #9aa0b0;
+  margin-top: 0.3rem;
+  font-family: 'Courier New', monospace;
+}
+
+.algoCI {
+  font-size: 0.65rem;
+  color: #5a6070;
+  font-family: 'Courier New', monospace;
+  margin-top: 0.2rem;
+}
+
+.algoVs {
+  font-size: 1.2rem;
+  color: #5a6070;
+  font-weight: 700;
+}
+
+/* Ablation */
+.ablationChart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 1rem 0;
+}
+
+.ablationRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ablationLabel {
+  font-size: 0.78rem;
+  color: #9aa0b0;
+  font-family: 'Courier New', monospace;
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.ablationTrack {
+  flex: 1;
+  height: 18px;
+  background: #1a1d24;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.ablationBaseline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #3a3f50;
+  z-index: 2;
+}
+
+.ablationFill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.ablationNum {
+  font-size: 0.9rem;
+  font-family: 'Courier New', monospace;
+  width: 44px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.ablationNote {
+  font-size: 0.85rem;
+  color: #5a6070;
+  font-style: italic;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .primaryResult {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .helpLabel {
+    width: 100px;
+    font-size: 0.72rem;
+  }
+
+  .helpCI {
+    display: none;
+  }
+
+  .qualityLabel {
+    width: 100px;
+    font-size: 0.7rem;
+  }
+
+  .ablationLabel {
+    width: 140px;
+    font-size: 0.7rem;
+  }
+}

@@ -1,0 +1,128 @@
+.implicationsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.implicationsGrid em {
+  color: #f4a261;
+  font-style: normal;
+}
+
+/* Limitations */
+.limitations {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.limitation {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: #13151a;
+  border: 1px solid #252830;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.limitNum {
+  font-size: 1.4rem;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  color: #3a3f50;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.limitation strong {
+  display: block;
+  color: #e8eaf0;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.limitation p {
+  font-size: 0.82rem;
+  margin: 0;
+  color: #5a6070;
+}
+
+/* Future work */
+.futureList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.futureItem {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  font-size: 0.92rem;
+  color: #9aa0b0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #1a1d24;
+}
+
+.futureArrow {
+  color: #4ea8de;
+  flex-shrink: 0;
+  font-family: 'Courier New', monospace;
+}
+
+/* Takeaway */
+.takeaway {
+  background: linear-gradient(135deg, #0d1520 0%, #13151a 50%, #0d1a0d 100%);
+  border: 1px solid #2d4030;
+  border-radius: 12px;
+  padding: 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin: 1.5rem 0;
+}
+
+.takeawayIcon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.takeawayTitle {
+  color: #52b788;
+  margin-bottom: 0.75rem;
+}
+
+.takeawayText {
+  color: #9aa0b0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0.75rem;
+}
+
+.takeawayCitation {
+  font-size: 0.75rem;
+  font-family: 'Courier New', monospace;
+  color: #5a6070;
+}
+
+.takeawayCitation a {
+  color: #4ea8de;
+}
+
+@media (max-width: 640px) {
+  .takeaway {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .limitation {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}

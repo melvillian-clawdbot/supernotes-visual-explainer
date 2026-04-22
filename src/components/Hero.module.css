@@ -1,0 +1,128 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 0;
+  gap: 2rem;
+}
+
+.badge {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badgeTag {
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #5a6070;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid #252830;
+  border-radius: 4px;
+}
+
+.title {
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #e8eaf0;
+}
+
+.super {
+  color: #4ea8de;
+}
+
+.subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: #9aa0b0;
+  margin: -1rem 0 0;
+  font-style: italic;
+}
+
+.crisis {
+  background: linear-gradient(135deg, #1a0d0d 0%, #13151a 100%);
+  border: 1px solid #3a2020;
+  border-left: 3px solid #f4a261;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.crisisNumber {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #f4a261;
+  font-family: 'Courier New', monospace;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.crisisText {
+  font-size: 1.05rem;
+  color: #c8a080;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.authors {
+  border-top: 1px solid #252830;
+  padding-top: 1.5rem;
+}
+
+.authorsLabel {
+  font-family: 'Courier New', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5a6070;
+  margin-bottom: 0.3rem;
+}
+
+.authorsList {
+  color: #9aa0b0;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.affiliations {
+  color: #5a6070;
+  font-size: 0.82rem;
+  margin: 0.2rem 0 0;
+  font-family: 'Courier New', monospace;
+}
+
+.scrollCue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #4ea8de;
+  font-family: 'Courier New', monospace;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  align-self: flex-start;
+}
+
+.scrollCue:hover {
+  opacity: 1;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .crisis {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+
+  .crisisNumber {
+    font-size: 3rem;
+  }
+}

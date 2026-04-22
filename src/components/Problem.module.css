@@ -1,0 +1,195 @@
+.explainer {
+  background: #13151a;
+  border: 1px solid #252830;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.explainer strong {
+  color: #4ea8de;
+}
+
+.explainer em {
+  color: #f4a261;
+  font-style: normal;
+}
+
+/* Funnel */
+.funnelContainer {
+  background: #13151a;
+  border: 1px solid #252830;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+}
+
+.funnelSubtitle {
+  font-size: 0.82rem;
+  font-family: 'Courier New', monospace;
+  color: #5a6070;
+  margin-bottom: 1.5rem;
+}
+
+.funnel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.funnelStep {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.funnelBar {
+  height: 28px;
+  width: var(--width);
+  background: var(--color);
+  border-radius: 0 4px 4px 0;
+  opacity: 0.85;
+  flex-shrink: 0;
+  transition: width 0.3s ease;
+}
+
+.funnelLabel {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.funnelPct {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e8eaf0;
+  font-family: 'Courier New', monospace;
+}
+
+.funnelDesc {
+  font-size: 0.82rem;
+  color: #9aa0b0;
+}
+
+.funnelNote {
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  color: #f4a261;
+  font-style: italic;
+  border-top: 1px solid #252830;
+  padding-top: 0.75rem;
+}
+
+/* Example note */
+.noteExample {
+  background: #13151a;
+  border: 1px solid #252830;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 1.5rem;
+}
+
+.noteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  background: #0f1015;
+  border-bottom: 1px solid #252830;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.noteStatus {
+  font-size: 0.72rem;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.08em;
+  color: #f4a261;
+  border: 1px solid rgba(244, 162, 97, 0.3);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.noteIcon {
+  font-size: 0.78rem;
+  color: #5a6070;
+  font-family: 'Courier New', monospace;
+}
+
+.noteBody {
+  padding: 1.25rem;
+  border-bottom: 1px solid #252830;
+}
+
+.noteText {
+  color: #c8cad0;
+  font-style: italic;
+  margin-bottom: 0.75rem;
+}
+
+.noteTags {
+  margin: 0;
+}
+
+.noteRatings {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  border-bottom: 1px solid #252830;
+}
+
+.ratingBar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ratingLabel {
+  font-size: 0.78rem;
+  color: #5a6070;
+  font-family: 'Courier New', monospace;
+  width: 130px;
+  flex-shrink: 0;
+}
+
+.ratingTrack {
+  flex: 1;
+  height: 8px;
+  background: #252830;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.ratingFill {
+  height: 100%;
+  border-radius: 4px;
+  opacity: 0.8;
+}
+
+.ratingPct {
+  font-size: 0.78rem;
+  color: #9aa0b0;
+  font-family: 'Courier New', monospace;
+  width: 32px;
+  text-align: right;
+}
+
+.noteFooter {
+  padding: 0.75rem 1.25rem;
+  font-size: 0.82rem;
+  color: #5a6070;
+  font-style: italic;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .funnelBar {
+    max-width: 50%;
+  }
+
+  .ratingLabel {
+    width: 90px;
+  }
+}
